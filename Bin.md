@@ -9,8 +9,8 @@ The can do the following things:
    - Call The Update Function For All Hexes     (```updateHexes()```)
 
  - Create Iterators:
-   - Get An Iterator For All Entities In The Structure (```getAll()```)
-   - Get An Iterator For All Entities Of A Given Type  (```getAllOfType<Type>()```)
-   - Get An Iterator For All Entities Near A Given One (```getAllNear(Entitiy*, unsigned int distance)```)
-   - Get An Iterator For All Entities Of A Given Type Near A Given One (```getAllNear<Type>(Entitiy*, unsigned int distance)```)
-   - Get An Iterator For All Hexes In The Structure    (```getAllHexes()```) (Alternatively, just get the 2D vector of Hex* ```getHexMap()```)
+   - All Entities In The Structure (```getAll()```)
+   - All Entities Of A Given Type  (```getAllOfType<Type>()```)
+   - All Entities Near A Given One (```getAllNear(Entitiy*, unsigned int distance)```)
+   - All Entities Of A Given Type Near A Given One (```getAllNear<Type>(Entitiy*, unsigned int distance)```)
+   - For All Hexes In The Structure    (```getAllHexes()```) (Alternatively, just get the 2D vector of Hex* ```getHexMap()```)
