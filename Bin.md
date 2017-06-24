@@ -13,4 +13,4 @@ The can do the following things:
    - All Entities Of A Given Type  (```getAllOfType<Type>()```)
    - All Entities Near A Given One (```getAllNear(Entitiy*, unsigned int distance)```)
    - All Entities Of A Given Type Near A Given One (```getAllNear<Type>(Entitiy*, unsigned int distance)```)
-   - For All Hexes In The Structure    (```getAllHexes()```) (Alternatively, just get the 2D vector of Hex* ```getHexMap()```)
+   - All Hexes In The Structure    (```getAllHexes()```) (Alternatively, just get the 2D vector of Hex* ```getHexMap()```)
