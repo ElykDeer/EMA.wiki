@@ -1,0 +1,1 @@
+Hexes and Entities have an ```void update(int)``` function that is called once per tick.
