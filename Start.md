@@ -4,7 +4,7 @@ To make a plugin for EMA, you must first understand what is required.  EMA plugi
 
 ## The Environment
 
-The environment is where all the entities live - it's the map.  The map is made of hexagon tiles, and every Hex Tile has its own set of properties.  All entity plugins require there to be an environment in mind when creating them, since the map is where they get all of their data.  The environment for a game such as Frogger could be as simple as a boolean: "Is this tile a road tile?"  Entities for such a game would then be cars, trucks, and of course the frog.  A template for the environment is provided in Plugins/Environment/Hex.(cpp/h).  These two files must have these names, and the classes inside of them must have the names they have, and they must have an ```void update(int)``` function, the rest is up to you.  EMA will create a map with the specifications made in Main/main.cpp, populated by your Hex tiles.
+The environment is where all the entities live - it's the map.  The map is made of hexagon tiles, and every Hex Tile has its own set of properties.  All entity plugins require there to be an environment in mind when creating them, since the map is where they get all of their data.  The environment for a game such as Frogger could be as simple as a boolean: "Is this tile a road tile?"  Entities for such a game would then be cars, trucks, and of course the frog.  A template for the environment is provided in Plugins/Environment/Hex.(cpp/h).  Read more about coding for the environment [here](https://github.com/SaplingStudios/EMA/wiki/The-Environment).
 
 ## The Entities
 
