@@ -8,7 +8,7 @@ The environment is where all the entities live - it's the map.  The map is made 
 
 ## The Entities
 
-Entity plugins can now be made with your environment in mind, and grab any data that they desire from it.  Entity plugins must have the file structure described [here](https://github.com/SaplingStudios/EMA/wiki/Plugin-Layout), which also explains which files do what and how to make your entity plugin.  An entity must have an ```void update(int)``` function.. This function will be called once per [pulse](https://github.com/SaplingStudios/EMA/wiki/The-Pulse).  A derived entity must call the constructor for the Entity class, which only requires its x/y location. 
+Entity plugins can now be made with your environment in mind, and grab any data that they desire from it.  Entity plugins must have the file structure described [here](https://github.com/SaplingStudios/EMA/wiki/Plugin-Layout).  An entity must have an ```void update(int)``` function.. This function will be called once per [pulse](https://github.com/SaplingStudios/EMA/wiki/The-Pulse).  A derived entity must call the constructor for the Entity class, which only requires its x/y location. 
 
 ## The Graphics
 
